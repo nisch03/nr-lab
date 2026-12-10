@@ -1,0 +1,423 @@
+@font-face {
+    font-family: "Lordish";
+    src: url("fonts/Lordish.ttf") format("truetype");
+}
+
+body {
+    margin: 0;
+}
+
+/* Home page banner */
+.hero {
+    min-height: 1000px;
+    padding: 24px 0;
+    box-sizing: border-box;
+    background-color: #101114;
+    background-image: url("img/album-banner2.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+}
+
+.hero a {
+    color: white;
+}
+
+
+
+/* Navigation bar */
+.hero nav {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    box-sizing: border-box;
+    background-color: transparent;
+   
+    
+}
+
+.hero nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 400px;
+    margin: 0;
+    padding: 0 16px;
+    list-style: none;
+}
+
+.hero nav a {
+    display: block;
+    padding: 12px 4px;
+    color: white;
+    text-decoration: none;
+}
+
+.hero nav a[aria-current="page"],
+.hero nav a:hover,
+.hero nav a:focus-visible {
+    color: #69acff;
+    
+}
+
+/* Artist name */
+.hero h1 {
+    margin: 110px 0 0;
+    font-family: "Lordish", Georgia, serif;
+    font-size: clamp(3rem, 8vw, 6rem);
+    transform: translateY(110px);
+}
+
+.hero h1 {
+    font-family: "Lordish", serif;
+    font-size: 180px;
+    font-weight: normal;
+    color: #c4c8cf;
+    text-align: center;
+    margin: 110px 0 0;
+    transform: translateY(110px);
+}
+
+
+/* Listen Now and Vinyl & More buttons */
+.hero .hero-buttons {
+    margin: 8px 0 0;
+    transform: translateY(110px);
+}
+
+.hero p a {
+    display: inline-block;
+    margin: 4px;
+    padding: 10px 18px;
+    border: 1px solid silver;
+    background-color: #101114;
+    text-decoration: none;
+}
+
+.hero p a:hover,
+.hero p a:focus-visible {
+    background-color: #69acff;
+    color: #101114;
+}
+.new-album h2 {
+    font-family: "Lordish", Georgia, serif;
+    font-size: 90px;
+    font-weight: normal;
+    margin: 20px 0;
+    
+}
+
+.new-album p {
+     font-size: 60px;
+}
+
+/* New Album Section */
+.new-album {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    padding: 80px 40px;
+    background-color: #000000;
+    color: white;
+    text-align: center;
+}
+
+/* Album Cover */
+.new-album img {
+    width: 450px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Album teaser section */
+.album-teaser {
+    background-color: #101114;
+    color: #c4c8cf;
+    text-align: center;
+    padding: 60px 24px;
+}
+
+.album-teaser h2 {
+    font-family: "Lordish", Georgia, serif;
+    font-size: 48px;
+    font-weight: normal;
+    margin: 0 0 32px;
+}
+
+.album-teaser video {
+    display: block;
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* SHOP PAGE */
+.shop-page {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: Georgia, serif;
+}
+
+.shop-page * {
+    box-sizing: border-box;
+}
+
+/* Shop navigation */
+.shop-header {
+    padding: 24px 20px 50px;
+    text-align: center;
+}
+
+.shop-header nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.shop-header nav a {
+    display: block;
+    padding: 12px 4px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.shop-header nav a:hover,
+.shop-header nav a:focus-visible,
+.shop-header nav a[aria-current="page"] {
+    color: #69acff;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+/* Artist name and Merch heading */
+.shop-header h1 {
+    margin: 50px 0 0;
+    font-weight: normal;
+}
+
+.shop-artist {
+    display: block;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.shop-title {
+    display: block;
+    font-family: "Lordish", Georgia, serif;
+    font-size: 100px;
+    color: #c4c8cf;
+}
+
+/* Product sections */
+.shop-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 24px 70px;
+    text-align: center;
+}
+
+.shop-section h2,
+.shop-order h2 {
+    font-family: "Lordish", Georgia, serif;
+    font-size: 42px;
+    font-weight: normal;
+    color: #c4c8cf;
+    margin: 0 0 40px;
+}
+
+/* Hat and hoodie side by side */
+.merch-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 60px;
+}
+
+.merch-product img {
+    display: block;
+    width: 100%;
+    height: 400px;
+    object-fit: contain;
+    margin: 0 auto 28px;
+}
+
+.merch-product h3 {
+    font-size: 22px;
+    font-weight: normal;
+    margin: 0 0 12px;
+}
+
+.merch-product p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.merch-product .product-price {
+    font-size: 20px;
+    margin: 16px 0;
+}
+
+/* Product and form buttons */
+.shop-button {
+    display: inline-block;
+    padding: 12px 24px;
+    border: 1px solid #c4c8cf;
+    background-color: #000000;
+    color: #ffffff;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.shop-button:hover,
+.shop-button:focus-visible {
+    background-color: #69acff;
+    color: #000000;
+}
+
+/* Vinyl below the apparel */
+
+.vinyl-product {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Order form */
+.shop-order {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 60px 24px;
+}
+
+.shop-order h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.shop-order > p {
+    text-align: center;
+    color: #c4c8cf;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.shop-order form {
+    display: grid;
+    gap: 12px;
+}
+
+.shop-order label {
+    margin-top: 12px;
+}
+
+.shop-order input,
+.shop-order select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #777777;
+    background-color: #101114;
+    color: #ffffff;
+    font: inherit;
+}
+
+.shop-order input:focus-visible,
+.shop-order select:focus-visible {
+    outline: 2px solid #69acff;
+    outline-offset: 2px;
+}
+
+.shop-order button {
+    margin-top: 20px;
+}
+
+/* Footer */
+.shop-footer {
+    border-top: 1px solid #333333;
+    padding: 40px 24px;
+    text-align: center;
+}
+
+.shop-footer p {
+    font-family: "Lordish", Georgia, serif;
+    font-size: 36px;
+    margin: 0;
+}
+
+/* Stack products on smaller screens */
+@media (max-width: 700px) {
+    .merch-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .merch-product img {
+        height: 300px;
+    }
+}
+
+/* Footer */
+.site-footer {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 50px 24px;
+}
+
+.footer-socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.footer-socials a {
+    display: inline-block;
+    padding: 8px;
+}
+
+.footer-socials img {
+    display: block;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.site-footer .footer-name {
+    font-family: "Lordish", Georgia, serif;
+    font-size: 48px;
+    margin: 0 0 12px;
+}
+
+.site-footer .footer-copyright {
+    font-size: 14px;
+    margin: 0 0 24px;
+}
+
+.site-footer nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.site-footer nav a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    opacity: 0.7;
+}
+
+.site-footer a:focus-visible {
+    outline: 2px solid #69acff;
+    outline-offset: 5px;
+}
